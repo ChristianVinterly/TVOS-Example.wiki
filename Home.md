@@ -3,4 +3,4 @@
 Based upon tutorial from Mark Price at https://www.youtube.com/watch?v=XmLdEcq-QNI&feature=youtu.be&a
 
 # License
-AFNetworking is released under the MIT license. See LICENSE for details.
+Example is released under the MIT license. See LICENSE for details.
